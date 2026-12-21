@@ -4,7 +4,6 @@
   "scripts": {
     "shoplazza": "shoplazza",
     "info": "shoplazza app info",
-    "generate": "shoplazza app generate",
     "deploy": "shoplazza app deploy"
   },
   "author": "",
